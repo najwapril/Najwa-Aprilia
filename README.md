@@ -25,6 +25,7 @@ A mobile app prototype designed to help users prepare for floods and find guidan
 - Role    : UI/UX Designer
 - Tools   : Figma
 - Features: Preparation checklist, flood action guide, and evacuation map
+- [View Project Documentation](https://github.com/najwapril/Rainfluence)
 - [View Interactive Prototype](https://www.figma.com/proto/ehfSv6umNvi1BNq4cq5WYm/HITLAB-26.2---Kelompok-3?page-id=513%3A1306&node-id=616-3748&p=f&viewport=-58%2C93%2C0.12&t=9W3tMnxoZPfXTxlZ-9&scaling=scale-down&content-scaling=fixed&starting-point-node-id=616%3A3748&show-proto-sidebar=1)
 
 ## Connect With Me
